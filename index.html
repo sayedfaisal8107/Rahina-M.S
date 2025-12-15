@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🌟 Modesty Abayas - Shop The Latest Collection (₹)</title>
+    <link rel="stylesheet" href="style.css"> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <div class="logo">Modesty Abayas</div>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Shop</a>
+            <a href="#">New Arrivals</a>
+            <a href="#">Contact</a>
+        </nav>
+        <div class="icons">
+            <button class="icon-btn" onclick="toggleCheckout()"><i class="fas fa-shopping-cart"></i> <span id="cart-count">0</span></button>
+            <button class="icon-btn" onclick="alert('Viewing Wishlist functionality. Use product button to add items.')"><i class="fas fa-heart"></i></button>
+        </div>
+    </header>
+
+    <main>
+        <h2>✨ Elegant New Arrivals ✨</h2>
+        
+        <section id="product-grid" class="product-grid">
+                        <div class="image-options" style="display: none;">
+                <i class="fas fa-images"></i> 4 Views
+            </div>
+                    </section>
+
+        <section id="checkout-section" class="checkout-section" style="display: none;">
+            <h3>🛒 Your Cart & Checkout (Total Bill)</h3>
+            
+            <ul id="cart-items-list">
+                </ul>
+
+            <div class="cart-summary-group">
+                <div class="cart-summary-line">
+                    <span>Subtotal:</span>
+                    <span id="subtotal">₹0</span>
+                </div>
+                <div class="cart-summary-line tax-line">
+                    <span>Tax (18% GST):</span>
+                    <span id="tax-amount">₹0</span>
+                </div>
+            </div>
+
+            <div class="cart-summary-line total-line" id="cart-total">
+                <span>Total Payable:</span>
+                <span id="total-payable">₹0</span>
+            </div>
+
+            <button class="payment-btn" onclick="handlePayment()">Proceed to Payment</button>
+        </section>
+
+        <section id="customer-reviews">
+            <h2>⭐ Customer Reviews</h2>
+            <div id="reviews-container" class="reviews-container">
+                </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Modesty Abayas. Elegance in Every Stitch. Prices in INR (₹).</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
